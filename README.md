@@ -2,7 +2,7 @@
 
 **Independent AI Researcher · Founder of [Aether](https://github.com/mohamud1961/Aether)**
 
-I direct **Aether**, an independent AI research lab working on **reliable autonomous intelligence**.
+**Aether** is a independent AI research lab working on **reliable correct intelligence**.
 
 Across frontier models, model families and scales, the leading failure mode in autonomous AI is not a lack of intelligence. Capable agents routinely treat unsupported assumptions as established facts, overlook contradictory evidence and confidently hand in wrong work. As AI systems take on longer, unfamiliar tasks without human oversight, verifiable correctness — not raw capability — is the primary bottleneck.
 
