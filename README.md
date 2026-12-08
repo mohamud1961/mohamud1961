@@ -4,7 +4,11 @@
 
 **Aether** is a independent AI research lab working on **reliable correct intelligence**.
 
-Across frontier models, model families and scales, the leading failure mode in autonomous AI is not a lack of intelligence. Capable agents routinely treat unsupported assumptions as established facts, overlook contradictory evidence and confidently hand in wrong work. As AI systems take on longer, unfamiliar tasks without human oversight, verifiable correctness — not raw capability — is the primary bottleneck.
+**The next frontier of AI is not greater intelligence, but verifiably correct intelligence.**
+
+Across model families and agents, architectures and scales, the same fundamental failure persists: AI treats assumptions as facts, disregards contradictory evidence and confidently delivers incorrect work.
+
+Aether's mission is to make correctness a fundamental property of autonomous intelligence.
 
 #### Core Scientific Findings
 
