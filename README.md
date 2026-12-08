@@ -1,32 +1,35 @@
 ### Mohamud Mohamud
 
-**Independent AI researcher directing [Aether](https://github.com/mohamud1961/Aether) — research into reliable autonomous intelligence.**
+**Independent AI Researcher · Founder of [Aether](https://github.com/mohamud1961/Aether)**
 
-> **Core question:** Why do intelligent AI agents produce incorrect work when they possess the intelligence, tools and information required to produce correct work?
+I direct **Aether**, an independent AI research lab working on **reliable autonomous intelligence**.
 
-I design the research questions, hypotheses, evaluation standards, experimental architecture, and scientific interpretation across the programme. AI coding and research agents (Claude, Codex, Gemini) are used extensively for implementation, trajectory analysis, and auditing under my direction; every published number is verified against primary run logs, with negative results and retractions kept on the record.
+Across frontier models, model families and scales, the leading failure mode in autonomous AI is not a lack of intelligence. Capable agents routinely treat unsupported assumptions as established facts, overlook contradictory evidence and confidently hand in wrong work. As AI systems take on longer, unfamiliar tasks without human oversight, verifiable correctness — not raw capability — is the primary bottleneck.
 
----
+#### Core Scientific Findings
 
-### Aether Research Programme (Four Connected Pillars)
-
-| Pillar | Repository / Report | Headline Evidence |
-|---|---|---|
-| **Failure Science & Lab Hub** | **[Aether](https://github.com/mohamud1961/Aether)** | **7,484** graded agent trials studied/classified (`797/853` internal failures ended in reported success; `15/16` audited failures had the deciding fact already in the workspace). Full [dated timeline](https://github.com/mohamud1961/Aether/blob/main/notebook/timeline.md) and [32 retired mechanisms](https://github.com/mohamud1961/Aether/blob/main/research/cemetery.md). |
-| **Evaluation Science** | **[AssumptionBench](https://github.com/mohamud1961/Aether/blob/main/research/assumptionbench.md)** | Frontier agents inspected decisive contradicting evidence in **8/8** runs and acted on it in **0/8**. Preregistered pricing experiment: resolving one premise cut checking the next from **5/6 → 1/6** (`p = 0.042` one-sided). **9/10** L1 tasks pass five validity gates. |
-| **Model-Level & Weight Research** | **[Unstated Values](https://github.com/mohamud1961/unstated-values)** · **[Weight-Level Report](https://github.com/mohamud1961/Aether/blob/main/research/weight-level-research.md)** | Mid-layer linear probes read "not stated" at **AUROC 1.00** (`Qwen2.5 0.5B–7B`); probe-gated steering cuts example copying **33 → 0/48** (`7B`). `Flint 40B` LoRA cut fill-ins **118 → 36/180** while exposing merged closing-bracket damage (`14/32 → 11/32` TB 2.1). `77` promotional `30B` SFT runs causally proved $1/L$ length bias (`0.490` vs `0.486` pred) and `4` preserved `Qwen3-8B` adapters isolated *verification syntax without verification semantics*. |
-| **Harness Engineering** | **[Core Agent](https://github.com/mohamud1961/core-agent)** | Lean Python agent runtime built as Aether's clean measurement instrument: matched Codex on 25 Terminal-Bench 2.1 tasks (**25/25** each, same model) at **26% lower cost** (`$0.416` vs `$0.563`). |
+1. **A model can possess information indicating that its assumption is wrong, yet continue acting on that assumption.** Across thousands of autonomous agent trials, controlled frontier experiments and internal activation studies from `0.5B` to `40B` parameters, models frequently represent or encounter the deciding facts while still executing the unsupported action.
+2. **Teaching a model to perform verification actions does not necessarily teach it to use the resulting evidence to establish whether its work is correct.** Post-training can increase checking behaviour while leaving models willing to ignore contradicting or blank test output and declare completion anyway — showing why reliable autonomy requires deeper weight-level interventions than conventional fine-tuning.
 
 ---
 
-### Related Research Programme
+### Aether — One Unified Research Programme
 
-- **[latent-handoff-safety-evidence](https://github.com/mohamud1961/latent-handoff-safety-evidence):** Public pre-registered evidence, sealed results, and checksums on monitoring and authorising AI-to-AI latent state handoffs (early-warning firewall AUROC `0.967`, harm `47% → 4%`; pre-output tool prediction `98.2%` vs `85.5%` text baseline).
+Every repository below is part of **Aether**, organised around a single scientific objective:
+
+- **[Aether](https://github.com/mohamud1961/Aether)** — The central research lab: cross-benchmark failure science across thousands of frontier agent trials, **AssumptionBench** (independent evaluation of assumption-driven failures), weight-level post-training research, negative results and the full research roadmap.
+- **[Unstated Values](https://github.com/mohamud1961/unstated-values)** — Aether's mechanistic and model-internals benchmark across seven open models and four families: how models represent missing information internally, why they still fabricate values and why naive weight edits cause hidden coding regressions.
+- **[Core Agent](https://github.com/mohamud1961/core-agent)** — Aether's lean autonomous agent runtime and experimental instrument, built to isolate model behaviour cleanly and matching frontier agents at substantially lower trajectory cost.
+
+#### Related Research Programme
+
+- **[Latent Handoff Safety](https://github.com/mohamud1961/latent-handoff-safety-evidence)** — Pre-registered empirical evidence on monitoring, authorising and controlling direct internal-state handoffs between AI models.
 
 ---
 
-### Current Status & Collaboration
+### Direction, Methodology & Funding
 
-- **Research status:** Active independent programme — temporarily paused from running new compute to prepare for funded open-weight autonomous validation, outcome-grounded environmental RL, and AssumptionBench L2 workflows.
-- **Open to:** Research grants, fellowships, research engineering / evaluation collaborations, and RL environment or benchmark work. UK, remote.
-- **Links:** [Aether Research Hub](https://github.com/mohamud1961/Aether) · [Weight-Level Research](https://github.com/mohamud1961/Aether/blob/main/research/weight-level-research.md) · [LinkedIn](https://www.linkedin.com/in/mohamud-m-33558328a/)
+I lead the research questions, hypotheses, experimental architecture, evaluation standards and scientific interpretation across Aether. AI research and coding agents are used extensively for implementation, trajectory analysis and auditing under my direction; every published claim is grounded in primary run logs, with negative results and falsifications kept on the record.
+
+**Open to:** research grants, fellowships, research collaborations and evaluation / RL environment partnerships. UK, remote.  
+[Aether Research Hub](https://github.com/mohamud1961/Aether) · [Weight-Level Research](https://github.com/mohamud1961/Aether/blob/main/research/weight-level-research.md) · [LinkedIn](https://www.linkedin.com/in/mohamud-m-33558328a/)
