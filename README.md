@@ -2,7 +2,7 @@
 
 **Independent AI Researcher · Founder of [Aether](https://github.com/mohamud1961/Aether)**
 
-**Aether** is a independent AI research lab working on **reliable correct intelligence**.
+**Aether** is an independent AI research lab working on **reliable correct intelligence**.
 
 **The next frontier of AI is not greater intelligence, but verifiably correct intelligence.**
 
